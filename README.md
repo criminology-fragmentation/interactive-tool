@@ -1,16 +1,9 @@
-# Do Criminologists Read Each Other's Work?
-
-**A Longitudinal Analysis of Cross-Citation Patterns, 1960–2025**
-
-Zarina I. Vakhitova, Monash University
+# Asymmetric Integration:  
+**Testing the Fragmentation Thesis in Criminology using 65 years of Citation Data**
 
 ---
 
 ## Overview
-
-This repository contains the interactive companion tool and replication materials for:
-
-> Vakhitova, Z. I. (2026). Do criminologists read each other's work? A longitudinal analysis of cross-citation patterns, 1960–2025.
 
 The paper tests three claims embedded in the fragmentation thesis: that (1) criminology is a fragmented discipline; (2) fragmentation is accelerating; and (3) the pattern of disengagement is symmetric. Using article-level citation data from the Web of Science for twenty-three criminology journals spanning four intellectual traditions (quantitative/empirical, applied/practice, international/comparative, and critical/theoretical), it constructs a longitudinal record of cross-citation patterns covering the 1960s through 2025.
 
@@ -18,9 +11,9 @@ The findings suggest that fragmentation rose through the 1980s and 1990s, peaked
 
 ## Interactive Explorer
 
-**[Launch the interactive tool →](https://zarina-vakhitova.github.io/criminology-fragmentation/)**
+**[Launch the interactive tool →](https://criminology-fragmentation.github.io/interactive-tool/)**
 
-The interactive cluster specification explorer allows readers to reassign any of the 23 journals to a different intellectual tradition and watch the fragmentation ratio recompute in real time across the full 1973–2025 time series. This makes the paper's robustness checks transparent and testable: readers can verify for themselves that the arc-shaped trajectory is not an artefact of how individual journals were classified.
+The interactive cluster specification explorer allows readers to reassign any of the 23 journals to a different intellectual tradition and watch the fragmentation ratio recompute in real time across the full 1973–2025 time series. The purpose of this tool is to make the paper's robustness checks transparent and testable: readers can verify for themselves that the arc-shaped trajectory is not an artefact of how individual journals were classified.
 
 ### How to use it
 
@@ -63,26 +56,6 @@ The script reads the raw WoS data files (not included due to licensing) and prod
 
 The primary analyses were originally implemented in Python 3 using NumPy, pandas, SciPy, and Matplotlib. The R script is an independent replication that produces identical numerical outputs.
 
-## Citation
-
-If you use the data, code, or interactive tool from this repository, please cite:
-
-```bibtex
-@article{vakhitova2026criminologists,
-  author  = {Vakhitova, Zarina I.},
-  title   = {Do Criminologists Read Each Other's Work? {A} Longitudinal 
-             Analysis of Cross-Citation Patterns, 1960--2025},
-  year    = {2026},
-  note    = {Monash University}
-}
-```
-
 ## Licence
 
 The code and interactive tool are released under the [MIT Licence](https://opensource.org/licenses/MIT). The processed data files are released under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The raw Web of Science data are subject to Clarivate's terms of use and are not included.
-
-## Contact
-
-Zarina I. Vakhitova — [zarina.vakhitova@monash.edu](mailto:zarina.vakhitova@monash.edu)
-
-School of Social Sciences, Monash University, Melbourne, Australia
