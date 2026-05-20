@@ -11,7 +11,7 @@ The findings suggest that fragmentation rose through the 1980s and 1990s, peaked
 
 ## Interactive Explorer
 
-**[Launch the interactive tool →](https://criminology-fragmentation.github.io/interactive-tool/)**
+**[Launch the interactive tool →](https://criminology-research.github.io/interactive-tool/)**
 
 The interactive cluster specification explorer allows readers to reassign any of the 23 journals to a different intellectual tradition and watch the fragmentation ratio recompute in real time across the full 1973–2025 time series. The purpose of this tool is to make the paper's robustness checks transparent and testable: readers can verify for themselves that the arc-shaped trajectory is not an artefact of how individual journals were classified.
 
